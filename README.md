@@ -9,7 +9,6 @@ Java 17 · Spring Boot 3.3 · Spring Data JPA · Lombok · PostgreSQL 16 · Dock
 
 ```bash
 git clone https://github.com/USERNAME/savings-account-service.git
-cd savings-account-service
 ```
 
 ## Endpoints
